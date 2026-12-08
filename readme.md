@@ -80,6 +80,7 @@ Code review is the systematic examination (sometimes referred to as peer review)
 
 - [Axolo](https://www.axolo.co) Github/GitLab Slack integration. Create one ephemeral channel per pull request/ merge request.
 - [Crucible](https://www.atlassian.com/software/crucible) Atlassian's on-premise code review tool.
+- [Deskfleet.dev](https://deskfleet.dev) Multi-machine coding bot network with exact-commit PR reviews, Bot Spaces, and cross-owner A2A reviews.
 - [Gerrit](https://www.gerritcodereview.com/) Open source git code review tool originating out of Google.
 - [GitHub](https://github.com) Git hosting and pioneer of the "Pull Request".
 - [Gitpod](https://gitpod.io) Code review pull requests in a full IDE within your browser.
