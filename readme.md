@@ -88,6 +88,7 @@ Code review is the systematic examination (sometimes referred to as peer review)
 - [PullNotifier](https://www.pullnotifier.com/) Improve pull request visibility and overall productivity for dev teams using Github and Slack.
 - [PullRequest](https://www.pullrequest.com/) Code review as a service for GitHub pull requests.
 - [Reviewable](https://reviewable.io/) Code review tool built on top of GitHub pull requests.
+- [ReviewRouter](https://github.com/777genius/review-router-ai) Free-to-start, self-hostable AI code review with a dashboard for review memory, skills, MCP tools and statistics; the upstream OpenCodeReview benchmark reports up to 9.5x faster reviews and 14.7x fewer tokens than a general-purpose agent.
 - [Review Board](https://www.reviewboard.org/) Open source review tool that is SCM/platform neutral.
 - [Sider](https://sider.review/) Automated code review service for GitHub.
 - [Softagram](https://softagram.com/) Automated code change visualization (and dependency analytics) for pull requests, merge requests (GitLab) and patch sets (Gerrit).
