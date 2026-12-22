@@ -94,6 +94,7 @@ Code review is the systematic examination (sometimes referred to as peer review)
 - [SonarCloud](https://sonarcloud.io) Detect code smells, bugs and vulnerabilities in Azure DevOps, Bitbucket and GitHub repositories.
 - [Upsource](https://www.jetbrains.com/upsource/) JetBrain's on-premise git/mercurial/perforce/svn code review tool.
 - [Viezly](https://viezly.com) Code review service with pull request visualization and enhanced navigation between changes.
+- [Vestige](https://github.com/samvallad33/vestige) Open-source Rust nervous system for AI coding agents that attaches offline Ed25519 in-toto Statement v1 DSSE proof-carrying receipts directly to pull requests alongside a BLAKE3 hash-chained audit ledger.
 
 ## Contribute
 
