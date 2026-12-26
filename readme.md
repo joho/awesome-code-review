@@ -94,6 +94,7 @@ Code review is the systematic examination (sometimes referred to as peer review)
 - [SonarCloud](https://sonarcloud.io) Detect code smells, bugs and vulnerabilities in Azure DevOps, Bitbucket and GitHub repositories.
 - [Upsource](https://www.jetbrains.com/upsource/) JetBrain's on-premise git/mercurial/perforce/svn code review tool.
 - [Viezly](https://viezly.com) Code review service with pull request visualization and enhanced navigation between changes.
+- [Incomplete Fix Guard Action](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency MIT GitHub Action that catches incomplete security/bug fixes and missing sibling-site patches during PR code review.
 
 ## Contribute
 
